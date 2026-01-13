@@ -1,0 +1,20 @@
+package com.example.demo;
+
+import org.springframework.web.bind.annotation.GetMapping;
+import org.springframework.web.bind.annotation.RestController;
+
+@RestController
+public class Hello {
+
+    @GetMapping("/hello")
+    public String hello(){
+        return "this is the second line";
+
+    }
+
+    @GetMapping("/")
+    public String home(){
+        return "this is the first line";
+
+    }
+}
